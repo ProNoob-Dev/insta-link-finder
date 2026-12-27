@@ -1,0 +1,10 @@
+# Copy to .dev.vars for `wrangler dev`. Never commit real values.
+# In production use: npx wrangler secret put <NAME>
+IG_ACCESS_TOKEN=
+IG_APP_SECRET=
+WEBHOOK_VERIFY_TOKEN=
+VISION_API_KEY=
+SERPER_API_KEY=
+BRAVE_SEARCH_API_KEY=
+# Local dev only: accept unsigned webhooks when IG_APP_SECRET is unset.
+# ALLOW_UNSIGNED_WEBHOOK=1

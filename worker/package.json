@@ -1,0 +1,1 @@
+{"name":"seekho-link-finder-worker","private":true,"scripts":{"deploy":"npx wrangler deploy","dev":"npx wrangler dev","test":"node --test test/*.test.js"},"type":"module"}

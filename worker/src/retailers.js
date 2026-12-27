@@ -1,0 +1,33 @@
+// Retailer registry, ported from ../app.py. product = path regex for direct
+// product pages only; search = template ({q} encoded, {q_dash} dashed);
+// affiliate tag value comes from the <NAME>_AFFILIATE_TAG env var.
+export default [
+  { name: "Amazon", domains: ["amazon.in"], product: /\/dp\/|\/gp\/product\//,
+    search: "https://www.amazon.in/s?k={q}", affiliateParam: "tag" },
+  { name: "Flipkart", domains: ["flipkart.com"], product: /\/p\//,
+    search: "https://www.flipkart.com/search?q={q}", affiliateParam: "affid" },
+  { name: "Meesho", domains: ["meesho.com"], product: /\/p\/[a-z0-9]+/,
+    search: "https://www.meesho.com/search?q={q}", affiliateParam: "utm_source" },
+  { name: "Shopsy", domains: ["shopsy.in"], product: /\/p\//,
+    search: "https://www.shopsy.in/search?q={q}", affiliateParam: "affid" },
+  { name: "Myntra", domains: ["myntra.com"], product: /\/buy$|\/\d{5,}(\/|$)/,
+    search: "https://www.myntra.com/{q_dash}", affiliateParam: "utm_source" },
+  { name: "AJIO", domains: ["ajio.com"], product: /\/p\/\d+/,
+    search: "https://www.ajio.com/search/?text={q}", affiliateParam: "utm_source" },
+  { name: "Etsy", domains: ["etsy.com"], product: /\/listing\/\d+/,
+    search: "https://www.etsy.com/in-en/search?q={q}", affiliateParam: "utm_source" },
+  { name: "Nykaa", domains: ["nykaa.com", "nykaafashion.com"], product: /\/p\/\d+/,
+    search: "https://www.nykaa.com/search/result/?q={q}", affiliateParam: "utm_source" },
+  { name: "Tata CLiQ", domains: ["tatacliq.com"], product: /\/p-[a-z0-9]+/,
+    search: "https://www.tatacliq.com/search/?searchCategory=all&text={q}", affiliateParam: "utm_source" },
+  { name: "Snapdeal", domains: ["snapdeal.com"], product: /^\/product\//,
+    search: "https://www.snapdeal.com/search?keyword={q}", affiliateParam: "utm_source" },
+  { name: "JioMart", domains: ["jiomart.com"], product: /^\/p\//,
+    search: "https://www.jiomart.com/search/{q}", affiliateParam: "utm_source" },
+  { name: "Croma", domains: ["croma.com"], product: /\/p\/\d+/,
+    search: "https://www.croma.com/searchB?q={q}", affiliateParam: "utm_source" },
+  { name: "Reliance Digital", domains: ["reliancedigital.in"], product: /\/p\/\d+/,
+    search: "https://www.reliancedigital.in/search?q={q}", affiliateParam: "utm_source" },
+  { name: "eBay", domains: ["ebay.in", "ebay.com"], product: /\/itm\//,
+    search: "https://www.ebay.in/sch/i.html?_nkw={q}", affiliateParam: "utm_source" },
+];

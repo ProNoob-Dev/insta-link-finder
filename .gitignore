@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+*.db
+.dev.vars
+worker/.dev.vars
+node_modules/
+.wrangler/
+shots/
+worker/.webhook-verify-token

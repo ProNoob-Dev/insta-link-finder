@@ -1,0 +1,48 @@
+name = "seekho-link-finder"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+# Create once:  npx wrangler kv namespace create RESULTS
+# then paste the returned id below (and preview_id from --preview if wanted).
+[[kv_namespaces]]
+binding = "RESULTS"
+id = "37a616d8bf8a42b08feaddab03bca5ef"
+
+[ai]
+binding = "AI"
+
+# Non-secret config. Secrets go through `wrangler secret put`, never here:
+# IG_ACCESS_TOKEN, IG_APP_SECRET, WEBHOOK_VERIFY_TOKEN,
+# VISION_API_KEY, SERPER_API_KEY, BRAVE_SEARCH_API_KEY
+[vars]
+APP_NAME = "Seekho With Jai"
+IG_HANDLE = "seekho_with_jai"
+PUBLIC_BASE_URL = "https://seekho-link-finder.genuinetvbackup.workers.dev"
+CONTACT_EMAIL = ""
+CACHE_TTL_HOURS = "72"
+RATE_LIMIT_PER_HOUR = "10"
+SAVEREEL_URL = "https://savereel.genuinetv.workers.dev"
+VISION_BASE_URL = "https://api.openai.com/v1"
+VISION_MODEL = "gpt-4o-mini"
+GEMINI_MODEL = "gemini-3-flash-preview"
+# Retailers: comma-separated subset/order. Empty = all 12.
+RETAILERS = ""
+MAX_LINKS_PER_PRODUCT = "8"
+DM_MAX_LINKS = "4"
+IG_USER_ID = "17841410222279322"
+GRAPH_HOST = "graph.facebook.com"
+GRAPH_API_VERSION = "v21.0"
+# Affiliate tags (optional, one per retailer; not secret)
+AMAZON_AFFILIATE_TAG = ""
+FLIPKART_AFFILIATE_TAG = ""
+MEESHO_AFFILIATE_TAG = ""
+SHOPSY_AFFILIATE_TAG = ""
+MYNTRA_AFFILIATE_TAG = ""
+AJIO_AFFILIATE_TAG = ""
+NYKAA_AFFILIATE_TAG = ""
+TATA_CLIQ_AFFILIATE_TAG = ""
+SNAPDEAL_AFFILIATE_TAG = ""
+JIOMART_AFFILIATE_TAG = ""
+CROMA_AFFILIATE_TAG = ""
+RELIANCE_DIGITAL_AFFILIATE_TAG = ""
